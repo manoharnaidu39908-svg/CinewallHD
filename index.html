@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CineWall HD</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>CineWall HD</h1>
+
+<input
+type="text"
+id="search"
+placeholder="Search Wallpapers..."
+onkeyup="searchWallpaper()">
+
+</header>
+
+<nav>
+
+<button onclick="filterCat('All')">All</button>
+
+<button onclick="filterCat('Nature')">Nature</button>
+
+<button onclick="filterCat('Cinema')">Cinema</button>
+
+<button onclick="filterCat('Devotional')">Devotional</button>
+
+</nav>
+
+<div id="gallery">
+
+<!-- Nature -->
+
+<div class="card" data-cat="Nature">
+
+<img src="images/nature1.jpg" alt="Nature">
+
+<h3>Nature</h3>
+
+<div class="buttons">
+
+<a href="images/nature1.jpg" download>
+<button><i class="fa-solid fa-download"></i> Download</button>
+</a>
+
+<button onclick="openImage('images/nature1.jpg')">
+<i class="fa-solid fa-expand"></i>
+</button>
+
+<button onclick="shareWhatsApp('nature Wallpaper')">
+<i class="fa-brands fa-whatsapp"></i>
+</button>
+
+</div>
+
+</div>
+
+<!-- Chiranjeevi -->
+
+<div class="card" data-cat="Cinema">
+
+<img src="images/Chiranjeevi.jpg" alt="Chiranjeevi">
+
+<h3>Chiranjeevi</h3>
+
+<div class="buttons">
+
+<a href="images/Chiranjeevi.jpg" download>
+<button><i class="fa-solid fa-download"></i> Download</button>
+</a>
+
+<button onclick="openImage('images/Chiranjeevi.jpg')">
+<i class="fa-solid fa-expand"></i>
+</button>
+
+<button onclick="shareWhatsApp('Chiranjeevi Wallpaper')">
+<i class="fa-brands fa-whatsapp"></i>
+</button>
+
+</div>
+
+</div>
+
+<!-- Mahesh -->
+
+<div class="card" data-cat="Cinema">
+
+<img src="images/Mahesh.jpg" alt="Mahesh">
+
+<h3>Mahesh Babu</h3>
+
+<div class="buttons">
+
+<a href="images/Mahesh.jpg" download>
+<button><i class="fa-solid fa-download"></i> Download</button>
+</a>
+
+<button onclick="openImage('images/Mahesh.jpg')">
+<i class="fa-solid fa-expand"></i>
+</button>
+
+<button onclick="shareWhatsApp('Mahesh Babu Wallpaper')">
+<i class="fa-brands fa-whatsapp"></i>
+</button>
+
+</div>
+
+</div>
+
+<!-- NTR -->
+
+<div class="card" data-cat="Cinema">
+
+<img src="images/NTR.jpg" alt="NTR">
+
+<h3>NTR</h3>
+
+<div class="buttons">
+
+<a href="images/NTR.jpg" download>
+<button><i class="fa-solid fa-download"></i> Download</button>
+</a>
+
+<button onclick="openImage('images/NTR.jpg')">
+<i class="fa-solid fa-expand"></i>
+</button>
+
+<button onclick="shareWhatsApp('NTR Wallpaper')">
+<i class="fa-brands fa-whatsapp"></i>
+</button>
+
+</div>
+
+</div>
+
+<!-- Pawan Kalyan -->
+
+<div class="card" data-cat="Cinema">
+
+<img src="images/Pawan Kalyan.jpg" alt="Pawan Kalyan">
+
+<h3>Pawan Kalyan</h3>
+
+<div class="buttons">
+
+<a href="images/Pawan Kalyan.jpg" download>
+<button><i class="fa-solid fa-download"></i> Download</button>
+</a>
+
+<button onclick="openImage('images/Pawan Kalyan.jpg')">
+<i class="fa-solid fa-expand"></i>
+</button>
+
+<button onclick="shareWhatsApp('Pawan Kalyan Wallpaper')">
+<i class="fa-brands fa-whatsapp"></i>
+</button>
+
+</div>
+
+</div>
+
+<!-- Lord Shiva -->
+
+<div class="card" data-cat="Devotional">
+
+<img src="images/Lord Shiva.jpg" alt="Lord Shiva">
+
+<h3>Lord Shiva</h3>
+
+<div class="buttons">
+
+<a href="images/Lord Shiva.jpg" download>
+<button><i class="fa-solid fa-download"></i> Download</button>
+</a>
+
+<button onclick="openImage('images/Lord Shiva.jpg')">
+<i class="fa-solid fa-expand"></i>
+</button>
+
+<button onclick="shareWhatsApp('Lord Shiva Wallpaper')">
+<i class="fa-brands fa-whatsapp"></i>
+</button>
+
+</div>
+
+</div>
+
+<!-- Lord Ayyappa -->
+
+<div class="card" data-cat="Devotional">
+
+<img src="images/Lord Ayyappa.jpg" alt="Lord Ayyappa">
+
+<h3>Lord Ayyappa</h3>
+
+<div class="buttons">
+
+<a href="images/Lord Ayyappa.jpg" download>
+<button><i class="fa-solid fa-download"></i> Download</button>
+</a>
+
+<button onclick="openImage('images/Lord Ayyappa.jpg')">
+<i class="fa-solid fa-expand"></i>
+</button>
+
+<button onclick="shareWhatsApp('Lord Ayyappa Wallpaper')">
+<i class="fa-brands fa-whatsapp"></i>
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- Full Screen Viewer -->
+
+<div id="viewer" class="viewer">
+
+<span class="close" onclick="closeImage()">&times;</span>
+
+<img id="viewerImg" src="" alt="Wallpaper Preview">
+
+</div>
+
+<footer>
+
+<p>More Wallpapers Coming Soon ❤️</p>
+
+<a href="https://instagram.com/Manohar_162" target="_blank">
+Follow @Manohar_162
+</a>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
